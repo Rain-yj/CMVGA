@@ -27,7 +27,7 @@ if errorlevel 1 (
 )
 echo.
 
-echo [Step 3/3] 模型训练（1000轮，跑满不早停）
+echo [Step 3/3] 模型训练（3 个随机种子，每个训练 1000 轮）
 echo ------------------------------------------------------------
 python train.py
 if errorlevel 1 (
@@ -39,7 +39,7 @@ if errorlevel 1 (
 echo.
 echo ============================================================
 echo   全部完成！
-echo   模型: checkpoint.pt
-echo   结果: results.json
+echo   各次模型: runs\cmvga-*\seed_*\checkpoint.pt
+echo   三次测试指标的平均值: results.json
 echo ============================================================
 pause
